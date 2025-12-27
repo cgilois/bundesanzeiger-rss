@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Bundesanzeiger – Official Notices (Germany)</title>
+    <link>https://www.bundesanzeiger.de</link>
+    <description>
+      Official notices and publications from the German Federal Gazette (Bundesanzeiger).
+    </description>
+    <language>de-DE</language>
+    <generator>GitHub Pages</generator>
+  </channel>
+</rss>
